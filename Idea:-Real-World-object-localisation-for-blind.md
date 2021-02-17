@@ -6,3 +6,4 @@ Combine **vision ai, text-to-speach, speach-to-command and arduino vibration bel
 * Voice command to start localising objects in the surrounding: _Where are my shoes_
 * Strap the smartphone on the chest, and put on a vibration belt to use this solution
 
+![](https://user-images.githubusercontent.com/7328002/108179178-998f1b80-7105-11eb-8ee9-9c7f6ce321e8.jpeg)
