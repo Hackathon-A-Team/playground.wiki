@@ -5,6 +5,7 @@ box "Client side" #LightBlue
 
 participant browser
 participant "Voice API" as voiceapi
+participant "TextToSpeach API" as readapi
 participant SPA
 end box
 
@@ -12,6 +13,7 @@ box "our backends" #LightBlue
 participant speachApi
 participant categoryApi
 participant extractionApi
+participant textToSpeachApi
 participant balanceApi
 end box
 
@@ -48,12 +50,24 @@ SPA <- categoryApi: command
 alt balance command
 SPA <-> balanceApi: get the balances
 SPA -> SPA: render the balance page
+
 else transfer command
 SPA -> extractionApi: transcription
 extractionApi -> entityModel: extraction
 SPA <- entityModel: extracted entities
 SPA -> SPA: render the transfer page
+
 end alt
+
+SPA -> readapi: text of response
+SPA <- readapi: audio file
+SPA -> browser: play audio
+
+
+
+
+
+
 ```
 
 
