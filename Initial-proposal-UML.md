@@ -1,3 +1,4 @@
+```
 actor Customer as cust
 
 box "Client side" #LightBlue
@@ -53,7 +54,7 @@ extractionApi -> entityModel: extraction
 SPA <- entityModel: extracted entities
 SPA -> SPA: render the transfer page
 end alt
-
+```
 
 
 
